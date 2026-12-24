@@ -7,12 +7,12 @@ You need [Go 1.24.7](https://go.dev/dl/). Keep the `app` and `webview2` folders 
 PowerShell:
 
     $env:GOOS="windows"; $env:GOARCH="amd64"; $env:CGO_ENABLED="0"
-    go build -trimpath -ldflags "-s -w -H windowsgui" -o "YN Simulator.exe" .
+    go build -trimpath -buildvcs=false -ldflags "-s -w -H windowsgui" -o "YN Simulator.exe" .
     Get-FileHash "YN Simulator.exe"
 
 Linux or Mac:
 
-    GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -H windowsgui" -o "YN Simulator.exe" .
+    GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -buildvcs=false -ldflags "-s -w -H windowsgui" -o "YN Simulator.exe" .
     sha256sum "YN Simulator.exe"
 
 The SHA-256 should be:
