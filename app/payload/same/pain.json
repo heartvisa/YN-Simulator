@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "duration": 80,
+  "god": false,
+  "ammo": false,
+  "rapid": true,
+  "range_cm": 0,
+  "height_cm": 0,
+  "mode": 1,
+  "distance": 0,
+  "ease": 0
+}
