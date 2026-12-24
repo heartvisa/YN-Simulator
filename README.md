@@ -64,7 +64,7 @@ These belong to the people who made them. The app downloads most of them from th
 | [Load Where Saved](https://github.com/utachiwana/gta6-load-where-saved/releases) | utachiwana |
 | [VISE](https://github.com/letilav0/VISE), which runs most of it | letilav0 |
 
-Inside the app: [ViceHook](https://github.com/0x000NULL/vicehook) by Ethan Aldrich (MIT), ViseLoader by sylvester, VICEHUSTLING (CC BY-NC 4.0), Slide by undefined20m (MIT, changed for controllers) and Back Seat Bags by reDragX (MIT). Rivals who rank up were inspired by Leonida Nemesis by VIper. Some gang spots came from the Open GTA 6 map data (CC BY 4.0). Fonts: Bowlby One (OFL) and Roboto (Apache 2.0).
+Inside the app: [ViceHook](https://github.com/0x000NULL/vicehook) by Ethan Aldrich (MIT), ViseLoader by sylvester (CC BY-NC 4.0, one small file from his VICEHUSTLING mod, which itself is not in here), Slide by undefined20m (MIT, changed for controllers) and Back Seat Bags by reDragX (MIT). Rivals who rank up were inspired by Leonida Nemesis by VIper. Some gang spots came from the Open GTA 6 map data (CC BY 4.0). Fonts: Bowlby One (OFL) and Roboto (Apache 2.0).
 
 ## Is it safe?
 
@@ -75,6 +75,8 @@ Inside the app: [ViceHook](https://github.com/0x000NULL/vicehook) by Ethan Aldri
 - No ads and no account.
 
 Windows might say the publisher is unknown. That's because the app doesn't have a paid certificate.
+
+**3 of 67 virus scanners flag 0.9.0** (Kaspersky, Bkav Pro and DeepInstinct, on December 24, 2026). Here's the [full scan](https://www.virustotal.com/gui/file/f66e0506fbaa8dc8770d0781d1ceefda519446ba1bb9633b517c0094d26e7ecb). I believe it's a false alarm: it's a new app without a certificate that downloads mods and puts files in a game folder. You don't have to take my word for it. All the code is in the [app](app) folder, and [BUILD.md](app/BUILD.md) shows how to build it and get the exact same file as the release.
 
 ## Something broke?
 
