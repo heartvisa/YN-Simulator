@@ -1,18 +1,18 @@
 # YN Simulator
 
-A full street life overhaul for GTA 6 story mode. 35 mods, one app, and everything already set up to work together. Every mod has its own on and off switch and its own settings, so run all of it or only the parts you like.
+A full street life overhaul for GTA 6 story mode. 39 mods, one app, and everything already set up to work together. Every mod has its own on and off switch and its own settings, so run all of it or only the parts you like.
 
-**Download:** get the newest zip from [Releases](../../releases). The full guide is in the zip and inside the app.
+**Download:** get the newest zip from [Releases](../../releases). The full guide is inside the app, under Help. What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## Easy install
 
 1. Start the game from VODKA once with no mods, then close it. Back up your saves.
 2. Open YN Simulator. It finds VODKA by itself.
-3. Leave **Set mods up like mine** on and press **Install everything**, or install only the mods you want.
+3. Pick your drug game, **Vice Hustling** or **ZoeLife**. Leave **Set mods up like mine** on and press **Install everything**, or install only the mods you want.
 4. Ten mods come from their own pages. The app takes you there. If it's a zip, download it and the app finds it. If it has its own installer, keep the app open while you run it, and it puts my changes and fixes on top by itself.
 5. Start the game from VODKA.
 
-**Coming from 0.8?** Open the new one and press **Update all**. Your settings and progress stay.
+**Coming from 0.8 or 0.9?** Open the new one and press **Update all**. Your settings and progress stay. After this one, the app can update itself.
 
 **Already have some of these mods?** Leave them. The app sees them and won't put in a second copy.
 
@@ -27,6 +27,10 @@ You need your own copy of GTA 6, build 1.0.2.1, running on PC through VODKA, and
 - **Self Defense:** fight back without stars when somebody else starts it.
 - **Franklin's Driving Ability:** L3 + R3 in a car. Time slows down and the tires stick.
 - **House Safe:** the safe in your Homestead house holds clean cash and dirty money, and nobody can touch it.
+- **Street Money:** what you make on the street is dirty. Drop it at a wash and come back for clean cash.
+- **Money Bag:** a duffel for your money and product. Wear it, set it down or keep it in your trunk.
+- **Map Key:** washes, bags, opps and more get their own list and pictures on the map.
+- **Backpack Look:** wear one of six other bags over Kingy's backpack.
 - **Repair Bill:** wreck your car and you pay for it.
 - **Fair Fight:** nobody shooting at you is bulletproof.
 - **Speed Limit Sign:** the speed limit and your speed on screen.
@@ -34,10 +38,11 @@ You need your own copy of GTA 6, build 1.0.2.1, running on PC through VODKA, and
 
 ## The rest of the setup
 
-These belong to the people who made them. The app downloads most of them from their makers' own pages when you install them. Slide and Back Seat Bags come inside the app, since their MIT license allows it.
+These belong to the people who made them. The app downloads most of them from their makers' own pages when you install them. Vice Hustling, Slide and Back Seat Bags come inside the app, since their licenses allow it.
 
 | Mod | Made by |
 | --- | --- |
+| [Vice Hustling](https://github.com/Sylvester404/VICEHUSTLING/releases) | sylvester, with changes by Heartvisa |
 | [ZoeLife](https://github.com/kingsupreme89/ZoeLife/releases) | kingsupreme89 |
 | [Agii's Euphoria](https://github.com/Agnaren/agiis-euphoria/releases) | Agnar |
 | [Sorry Officer](https://github.com/keiranross/SorryOfficer/releases) | keiranross |
@@ -60,11 +65,11 @@ These belong to the people who made them. The app downloads most of them from th
 | [Real Car Logos](https://github.com/robin00795/gta6-real-car-logos/releases) (has its own installer) | robin00795 |
 | [Back Seat Bags](https://libertycity.net/files/gta-6/250296-put-stash-bags-in-the-back-seat.html) | reDragX |
 | [Kingy's Functional Backpack](https://libertycity.net/files/gta-6/251015-kingys-functional-backpack-wearable.html) (zip from its page) | Kingy420 |
-| [TAMED](https://github.com/eyedeuh/TAMED/releases/tag/0.7.44-beta) (zip from its page, get 0.7.44) | eyedeuh |
+| [TAMED](https://github.com/eyedeuh/TAMED/releases) (zip from its page) | eyedeuh |
 | [Load Where Saved](https://github.com/utachiwana/gta6-load-where-saved/releases) | utachiwana |
 | [VISE](https://github.com/letilav0/VISE), which runs most of it | letilav0 |
 
-Inside the app: [ViceHook](https://github.com/0x000NULL/vicehook) by Ethan Aldrich (MIT), ViseLoader by sylvester (CC BY-NC 4.0, one small file from his VICEHUSTLING mod, which itself is not in here), Slide by undefined20m (MIT, changed for controllers) and Back Seat Bags by reDragX (MIT). Rivals who rank up were inspired by Leonida Nemesis by VIper. Some gang spots came from the Open GTA 6 map data (CC BY 4.0). Fonts: Bowlby One (OFL) and Roboto (Apache 2.0).
+Inside the app: [ViceHook](https://github.com/0x000NULL/vicehook) by Ethan Aldrich (MIT), Vice Hustling, ViseLoader and the controller helper by [sylvester](https://github.com/Sylvester404/VICEHUSTLING) (CC BY-NC 4.0, with changes listed in `scripts/vicehustling/CHANGES.txt`), Slide by undefined20m (MIT, changed for controllers) and Back Seat Bags by reDragX (MIT). Rivals who rank up were inspired by Leonida Nemesis by VIper. Some gang spots came from the Open GTA 6 map data (CC BY 4.0). Fonts: Bowlby One (OFL) and Roboto (Apache 2.0).
 
 ## Is it safe?
 
@@ -75,8 +80,6 @@ Inside the app: [ViceHook](https://github.com/0x000NULL/vicehook) by Ethan Aldri
 - No ads and no account.
 
 Windows might say the publisher is unknown. That's because the app doesn't have a paid certificate.
-
-**3 of 67 virus scanners flag 0.9.0** (Kaspersky, Bkav Pro and DeepInstinct, on December 24, 2026). Here's the [full scan](https://www.virustotal.com/gui/file/f66e0506fbaa8dc8770d0781d1ceefda519446ba1bb9633b517c0094d26e7ecb). I believe it's a false alarm: it's a new app without a certificate that downloads mods and puts files in a game folder. You don't have to take my word for it. All the code is in the [app](app) folder, and [BUILD.md](app/BUILD.md) shows how to build it and get the exact same file as the release.
 
 ## Something broke?
 
