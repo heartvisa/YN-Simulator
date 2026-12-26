@@ -1,5 +1,7 @@
 # Build it yourself
 
+Want the 0.10.0 code? It's in the 0.10.0 release: https://github.com/heartvisa/YN-Simulator/releases/tag/v0.10.0 in the file called app.source.0.10.0.zip. The app was rewritten in Rust for that version. This folder and the webview2 folder are the old 0.9.0 code, and the rest of this page is for building 0.9.0.
+
 This is the whole source of YN Simulator 0.9.0. Building it gives you the exact same file as the one in the release, so you can check that nothing was added.
 
 You need [Go 1.24.7](https://go.dev/dl/). Keep the `app` and `webview2` folders next to each other, then run this inside `app`:
